@@ -1,0 +1,165 @@
+{
+  "users": [
+    {
+      "id": "usr_anya",
+      "name": "Anya Sharma",
+      "email": "anya@example.com",
+      "phone": "+91 98765 43210",
+      "role": "user",
+      "passwordHash": "02a4cd2b3255ae9b994934f585bf3c1673fbbdd39c398058db86a395cf05bc17",
+      "salt": "demo_salt_user",
+      "verified": true,
+      "createdAt": "2026-06-01T09:30:00.000Z",
+      "profile": {
+        "address": "Indiranagar, Bengaluru",
+        "bloodGroup": "B+",
+        "medicalNotes": "No known allergies",
+        "emergencyPhrase": "Need help now",
+        "preferredLanguage": "English"
+      }
+    },
+    {
+      "id": "vol_kavya",
+      "name": "Kavya Rao",
+      "email": "kavya.volunteer@example.com",
+      "phone": "+91 99887 76655",
+      "role": "volunteer",
+      "passwordHash": "adb74f15d2d372b3389d1016e708c5762c1b10ae4c052a5989212e4ffb9eb6e8",
+      "salt": "demo_salt_volunteer",
+      "verified": true,
+      "createdAt": "2026-05-20T11:00:00.000Z",
+      "profile": {
+        "address": "MG Road, Bengaluru",
+        "coverageArea": "Central Bengaluru",
+        "skills": "First aid, night patrol",
+        "availability": "Evening and night"
+      }
+    },
+    {
+      "id": "vol_meera",
+      "name": "Meera Support Team",
+      "email": "meera.support@example.com",
+      "phone": "+91 91234 56780",
+      "role": "support",
+      "passwordHash": "ed704dc6938ceafaf36cf1069c256f13cb180c12522624ed94abee2aab0d1829",
+      "salt": "demo_salt_support",
+      "verified": false,
+      "createdAt": "2026-06-03T16:20:00.000Z",
+      "profile": {
+        "address": "Koramangala, Bengaluru",
+        "coverageArea": "South Bengaluru",
+        "skills": "Community response team",
+        "availability": "24x7"
+      }
+    },
+    {
+      "id": "adm_primary",
+      "name": "Platform Admin",
+      "email": "admin@sheshield.local",
+      "phone": "+91 90000 00000",
+      "role": "admin",
+      "passwordHash": "9a538fa7c2922e15c93ae18c8b25eeffb47df5014ad7437e02cc4ed70a7b6530",
+      "salt": "demo_salt_admin",
+      "verified": true,
+      "createdAt": "2026-05-01T08:00:00.000Z",
+      "profile": {
+        "department": "Safety Operations"
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "cnt_1",
+      "userId": "usr_anya",
+      "name": "Riya Sharma",
+      "relation": "Sister",
+      "phone": "+91 97654 32109",
+      "email": "riya@example.com"
+    },
+    {
+      "id": "cnt_2",
+      "userId": "usr_anya",
+      "name": "Nisha Menon",
+      "relation": "Friend",
+      "phone": "+91 96543 21098",
+      "email": "nisha@example.com"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alt_1001",
+      "userId": "usr_anya",
+      "userName": "Anya Sharma",
+      "message": "Felt unsafe near parking area",
+      "severity": "high",
+      "status": "closed",
+      "createdAt": "2026-06-08T19:40:00.000Z",
+      "closedAt": "2026-06-08T20:05:00.000Z",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "accuracy": 35,
+        "label": "Bengaluru city center"
+      },
+      "assignedResponderId": "vol_kavya",
+      "assignedResponderName": "Kavya Rao",
+      "timeline": [
+        {
+          "at": "2026-06-08T19:40:00.000Z",
+          "text": "SOS alert created"
+        },
+        {
+          "at": "2026-06-08T19:43:00.000Z",
+          "text": "Kavya Rao accepted the request"
+        },
+        {
+          "at": "2026-06-08T20:05:00.000Z",
+          "text": "Incident closed after assistance"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "res_1",
+      "name": "Central Safe Zone",
+      "type": "safe-zone",
+      "address": "MG Road Metro Station Help Desk",
+      "phone": "+91 080 1000 1000",
+      "lat": 12.9755,
+      "lng": 77.6068,
+      "hours": "24x7"
+    },
+    {
+      "id": "res_2",
+      "name": "Women's Helpline",
+      "type": "helpline",
+      "address": "State support line",
+      "phone": "1091",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "hours": "24x7"
+    },
+    {
+      "id": "res_3",
+      "name": "City Hospital Emergency",
+      "type": "medical",
+      "address": "Richmond Road",
+      "phone": "+91 080 2222 2222",
+      "lat": 12.9668,
+      "lng": 77.6086,
+      "hours": "24x7"
+    },
+    {
+      "id": "res_4",
+      "name": "Police Assistance Booth",
+      "type": "authority",
+      "address": "Brigade Road Junction",
+      "phone": "112",
+      "lat": 12.9701,
+      "lng": 77.6083,
+      "hours": "24x7"
+    }
+  ],
+  "sessions": []
+}

@@ -1,0 +1,23 @@
+{
+  "name": "women-safety-platform",
+  "version": "1.0.0",
+  "description": "Women Safety and Emergency Assistance Platform",
+  "main": "backend/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "women-safety",
+    "emergency-assistance",
+    "sos",
+    "node",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mongodb": "^7.3.0"
+  }
+}
